@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SureVote · Voter Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="nav">
+            <div class="brand"><img src="assets/images/2b17b730-6349-481d-a37d-97823ffb08f4.png" alt="" /> SureVote</div>
+            <div class="right">
+                <span id="welcomeText"></span>
+                <a class="btn small ghost" href="voter.html">Dashboard</a>
+                <a class="btn small ghost" href="results.html">Results</a>
+                <button class="btn small" id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="card">
+            <h2>Ballot</h2>
+            <p class="small">Every vote is immutably logged to our simulated blockchain for this MVP.</p>
+            <div class="grid cols-3">
+                <div class="kpi card">
+                    <div class="circle">I</div>
+                    <div>
+                        <strong>Ishaqa Ishaqa Abubakar <span title="Incumbent">🏆</span></strong><br/><span class="small">Unity in Progress</span><br/>
+                        <button class="btn primary small vote-btn" data-id="I">Vote Ishaqa</button>
+                    </div>
+                </div>
+                <div class="kpi card">
+                    <div class="circle">J</div>
+                    <div>
+                        <strong>Joseph Emmanuel</strong><br/><span class="small">Change We Need</span><br/>
+                        <button class="btn primary small vote-btn" data-id="J">Vote Joseph</button>
+                    </div>
+                </div>
+                <div class="kpi card">
+                    <div class="circle">M</div>
+                    <div>
+                        <strong>Anyangwa Matthew</strong><br/><span class="small">Future Forward</span><br/>
+                        <button class="btn primary small vote-btn" data-id="M">Vote Matthew</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="alreadyVoted" class="small" style="display:none; margin-top:10px;">
+                You have already voted. Thank you for participating.
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="footer-space"></div>
+
+    <script src="js/blockchain.js"></script>
+    <script src="js/voter.js"></script>
+</body>
+
+</html>

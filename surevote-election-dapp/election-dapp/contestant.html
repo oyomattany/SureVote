@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SureVote · Contestant Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<div class="container">
+  <div class="nav">
+    <div class="brand"><img src="assets/images/2b17b730-6349-481d-a37d-97823ffb08f4.png" alt="" /> SureVote</div>
+    <div class="right">
+      <span id="welcomeText"></span>
+      <a class="btn small ghost" href="voter.html">Dashboard</a>
+      <a class="btn small ghost" href="results.html">Results</a>
+      <button class="btn small" id="logoutBtn">Logout</button>
+    </div>
+  </div>
+</div>
+
+
+  <div class="container">
+    <div class="card">
+      <h2>Contestant Dashboard</h2>
+      <div class="form-control">
+        <label for="manifesto">Manifesto</label>
+        <input id="manifesto" placeholder="One-line headline of your manifesto" />
+      </div>
+      <div class="form-actions">
+        <button class="btn primary" id="applyBtn">Submit Application</button>
+        <span id="applyStatus" class="tag warn" style="display:none;">pending</span>
+      </div>
+      <p class="small">Your application status will be updated by an admin.</p>
+    </div>
+  </div>
+
+  <script src="js/blockchain.js"></script>
+  <script src="js/contestant.js"></script>
+</body>
+</html>

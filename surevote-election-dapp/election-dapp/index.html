@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SureVote · Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <div class="brand"><img src="assets/images/2b17b730-6349-481d-a37d-97823ffb08f4.png" alt="" /> SureVote</div>
+      <div class="right">
+        <a class="btn small ghost" href="index.html">Login</a>
+        <a class="btn small ghost" href="#" id="openRegister">Register</a>
+        <a class="btn small ghost" href="results.html">Results</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card" style="max-width:860px; margin: 16px auto;">
+      <h2>Login to SureVote</h2>
+      <p class="small">Use your National ID Number (NIN) and password.</p>
+
+      <div class="form-control">
+        <label for="nin">National ID Number (NIN)</label>
+        <input id="nin" placeholder="0000-0000-0000" autocomplete="username" />
+      </div>
+
+      <div class="form-control">
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="••••••••" autocomplete="current-password" />
+      </div>
+
+      <div class="form-actions">
+        <button class="btn primary" id="loginBtn">Login</button>
+        <a href="#" id="forgotLink">Forgot Password?</a>
+      </div>
+    </div>
+
+    <!-- Register modal (lightweight inline UI) -->
+    <div class="card" id="registerCard" style="max-width:860px; margin:16px auto; display:none;">
+      <h2>Create an Account</h2>
+      <div class="grid cols-2">
+        <div>
+          <div class="form-control">
+            <label for="regFullname">Full name</label>
+            <input id="regFullname" placeholder="Jane Doe" />
+          </div>
+          <div class="form-control">
+            <label for="regEmail">Email</label>
+            <input id="regEmail" type="email" placeholder="jane@example.com" />
+          </div>
+          <div class="form-control">
+            <label for="regNIN">National ID Number (NIN)</label>
+            <input id="regNIN" placeholder="0000-0000-0000" />
+          </div>
+        </div>
+        <div>
+          <div class="form-control">
+            <label for="regRole">Role</label>
+            <select id="regRole">
+              <option value="voter">Voter</option>
+              <option value="contestant">Contestant</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="form-control">
+            <label for="regPassword">Password</label>
+            <input id="regPassword" type="password" placeholder="Choose a strong password" />
+          </div>
+          <div class="form-actions">
+            <button class="btn primary" id="registerBtn">Create Account</button>
+            <button class="btn" id="closeRegister">Cancel</button>
+          </div>
+        </div>
+      </div>
+      <p class="small">By registering you agree to our terms. Roles are used to route you to the right dashboard.</p>
+    </div>
+  </div>
+
+  <div class="footer-space"></div>
+
+  <script src="js/blockchain.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
